@@ -1,0 +1,97 @@
+{% extends "base.html" %}
+
+{% block conteudo %}
+
+<div class="flex justify-between items-center mb-8">
+
+    <h2 class="text-3xl font-bold">
+        Matérias
+    </h2>
+    <a href="/nova_materia" class="btn btn-primary">
+        + Nova Matéria
+    </a>
+
+</div>
+
+
+<div class="card bg-base-100 shadow-xl">
+
+    <div class="card-body">
+
+        {% if materias %}
+
+        <div class="overflow-x-auto">
+
+            <table class="table">
+
+                <thead>
+
+                    <tr>
+                        <th>ID</th>
+                        <th>Nome</th>
+                        <th>Professor</th>
+                        <th>Ações</th>
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+                {% for materia in materias %}
+
+                    <tr>
+
+                        <td>{{ materia.id }}</td>
+
+                        <td>{{ materia.nome }}</td>
+
+                        <td>{{ materia.professor }}</td>
+
+
+                        <td class="flex gap-2">
+
+                            <a href="/editar_materia/{{ materia.id }}"
+                               class="btn btn-warning btn-sm">
+
+                                Editar
+
+                            </a>
+
+
+                            <a href="/excluir_materia/{{ materia.id }}"
+                               class="btn btn-error btn-sm">
+
+                                Excluir
+
+                            </a>
+
+                        </td>
+
+                    </tr>
+
+                {% endfor %}
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+
+        {% else %}
+
+        <div class="alert alert-info">
+
+            Nenhuma matéria cadastrada.
+
+        </div>
+
+        {% endif %}
+
+    </div>
+
+</div>
+
+
+{% endblock %}

@@ -1,0 +1,77 @@
+{% extends "base.html" %}
+
+{% block conteudo %}
+
+<div class="flex justify-center items-center min-h-[80vh]">
+
+    <div class="card w-full max-w-md bg-base-100 shadow-2xl">
+
+        <div class="card-body">
+
+            <h2 class="text-3xl font-bold text-center mb-2">
+                StudyFlow
+            </h2>
+
+            <p class="text-center text-gray-500 mb-6">
+                Crie sua conta
+            </p>
+
+            <form method="POST">
+
+                <label class="label">
+                    <span class="label-text">Nome</span>
+                </label>
+
+                <input
+                    type="text"
+                    name="nome"
+                    class="input input-bordered w-full"
+                    required>
+
+                <label class="label mt-3">
+                    <span class="label-text">E-mail</span>
+                </label>
+
+                <input
+                    type="email"
+                    name="email"
+                    class="input input-bordered w-full"
+                    required>
+
+                <label class="label mt-3">
+                    <span class="label-text">Senha</span>
+                </label>
+
+                <input
+                    type="password"
+                    name="senha"
+                    class="input input-bordered w-full"
+                    required>
+
+                <button class="btn btn-primary w-full mt-6">
+
+                    Cadastrar
+
+                </button>
+
+            </form>
+
+            <div class="text-center mt-4">
+
+                Já possui uma conta?
+
+                <a href="/login" class="link link-primary">
+
+                    Entrar
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

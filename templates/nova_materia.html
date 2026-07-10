@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+
+{% block conteudo %}
+
+<div class="max-w-2xl mx-auto">
+
+<div class="card bg-base-100 shadow-xl">
+
+<div class="card-body">
+
+
+<h2 class="text-3xl font-bold mb-5">
+    + Nova Matéria
+</h2>
+
+
+<form method="POST">
+
+
+<label class="label">
+    <span class="label-text">
+        Nome da Matéria
+    </span>
+</label>
+
+
+<input
+type="text"
+name="nome"
+placeholder="Ex.: Matemática"
+class="input input-bordered w-full"
+required>
+
+
+
+<label class="label mt-4">
+
+<span class="label-text">
+    Professor
+</span>
+
+</label>
+
+
+<input
+type="text"
+name="professor"
+placeholder="Nome do professor"
+class="input input-bordered w-full"
+required>
+
+
+
+<div class="flex gap-3 mt-6">
+
+
+<button class="btn btn-primary">
+
+Salvar
+
+</button>
+
+
+<a href="/materias" class="btn btn-outline">
+
+Voltar
+
+</a>
+
+
+</div>
+
+
+</form>
+
+
+</div>
+
+</div>
+
+</div>
+
+
+{% endblock %}

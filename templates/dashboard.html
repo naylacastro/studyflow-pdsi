@@ -1,0 +1,139 @@
+{% extends "base.html" %}
+
+{% block conteudo %}
+
+<!-- Banner -->
+<div class="hero bg-blue-300 rounded-3xl text-white mb-8 shadow-xl">
+
+    <div class="hero-content justify-between w-full py-10">
+
+        <div>
+
+            <h1 class="text-2xl font-inter">
+                Bem-vindo ao seu Dashboard do StudyFlow!
+            </h1>
+
+            <p class="py-3 text-lg opacity-90">
+                Organize suas matérias, tarefas e acompanhe seu desempenho de forma simples.
+            </p>
+
+            <a href="/materias" class="btn btn-primary">
+                Começar
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Cards -->
+
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 mb-8">
+
+    <div class="card bg-purple-300 shadow-xl">
+
+        <div class="card-body">
+
+            <div class="text-4xl">📚</div>
+
+            <h2 class="text-3xl font-bold">
+
+                {{ total_materias }}
+
+            </h2>
+
+            <p>Matérias</p>
+
+        </div>
+
+    </div>
+
+    <div class="card bg-yellow-300 shadow-xl">
+
+        <div class="card-body">
+
+            <div class="text-4xl">📝</div>
+
+            <h2 class="text-3xl font-bold">
+
+                {{ total_tarefas }}
+
+            </h2>
+            <p>Tarefas</p>
+
+        </div>
+
+    </div>
+
+    <div class="card bg-green-400 shadow-xl">
+
+        <div class="card-body">
+
+            <div class="text-4xl">✅</div>
+
+            <h2 class="text-3xl font-bold">
+
+                {{ tarefas_concluidas }}
+
+            </h2>
+
+            <p>Concluídas</p>
+
+        </div>
+
+    </div>
+
+    <div class="card bg-red-400 shadow-xl">
+
+        <div class="card-body">
+
+            <div class="text-4xl">⏳</div>
+
+            <h2 class="text-3xl font-bold">
+
+                {{ tarefas_pendentes }}
+
+            </h2>
+
+            <p>Pendentes</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Área inferior -->
+
+<div class="grid grid-cols-1 xl:grid-cols-2 gap-6">
+
+    <div class="card bg-base-100 shadow-xl">
+
+    </div>
+
+    <div class="card bg-gray-300 shadow-xl">
+
+        <div class="card-body">
+
+            <h2 class="card-title">
+                Confira algumas dicas aqui :)
+            </h2>
+
+            <ul class="list-disc ml-5 space-y-2">
+
+                <li>Cadastre todas as matérias que são necessárias.</li>
+
+                <li>Organize suas tarefas.</li>
+
+                <li>Acompanhe seu progresso pelo nosso Dashboard.</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,96 @@
+{% extends "base.html" %}
+
+{% block conteudo %}
+
+<div class="max-w-2xl mx-auto">
+
+    <div class="card bg-base-100 shadow-xl">
+
+        <div class="card-body">
+
+            <h2 class="card-title text-3xl mb-4">
+                + Nova Tarefa
+            </h2>
+
+            <form method="POST">
+
+                <div class="mb-4">
+
+                    <label class="label">
+                        <span class="label-text">Título</span>
+                    </label>
+
+                    <input
+                        type="text"
+                        name="titulo"
+                        class="input input-bordered w-full"
+                        placeholder="Digite o título da tarefa"
+                        required>
+
+                </div>
+
+                <div class="mb-4">
+
+                    <label class="label">
+                        <span class="label-text">Matéria</span>
+                    </label>
+
+                    <select
+                        name="materia"
+                        class="select select-bordered w-full"
+                        required>
+
+                        {% for materia in materias %}
+
+                        <option value="{{ materia.id }}">
+                            {{ materia.nome }}
+                        </option>
+
+                        {% endfor %}
+
+                    </select>
+
+                </div>
+
+                <div class="mb-6">
+
+                    <label class="label">
+                        <span class="label-text">Status</span>
+                    </label>
+
+                    <select
+                        name="status"
+                        class="select select-bordered w-full">
+
+                        <option>Pendente</option>
+                        <option>Concluída</option>
+
+                    </select>
+
+                </div>
+
+                <div class="flex gap-3">
+
+                    <button class="btn btn-primary">
+
+                        Salvar
+
+                    </button>
+
+                    <a href="/tarefas" class="btn btn-outline">
+
+                        Cancelar
+
+                    </a>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

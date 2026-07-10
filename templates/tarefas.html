@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+
+{% block conteudo %}
+
+<div class="flex justify-between items-center mb-8">
+    <div>
+        <h1 class="text-3xl font-bold">
+            Tarefas
+        </h1>
+        <p class="text-gray-500">
+            Gerencie todas as suas tarefas.
+        </p>
+    </div>
+    <a href="/nova_tarefa" class="btn btn-primary">
+        + Nova Tarefa
+    </a>
+</div>
+
+<div class="card bg-base-100 shadow-xl">
+    <div class="card-body">
+        <div class="overflow-x-auto">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Tarefa</th>
+                        <th>Matéria</th>
+                        <th>Status</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                {% if tarefas %}
+
+                    {% for tarefa in tarefas %}
+
+                    <tr>
+                        <td>{{ tarefa.titulo }}</td>
+                        <td>{{ tarefa.materia.nome }}</td>
+                        <td>
+                            {% if tarefa.status == "Concluída" %}
+                                <div class="badge badge-success">
+                                    Concluída
+                                </div>
+                            {% else %}
+                                <div class="badge badge-warning">
+                                    Pendente
+                                </div>
+                            {% endif %}
+
+                        </td>
+                        <td>
+
+                            <a href="/editar_tarefa/{{ tarefa.id }}"
+                               class="btn btn-warning btn-sm">
+                                Editar
+                            </a>
+
+                            <a href="/excluir_tarefa/{{ tarefa.id }}"
+                               class="btn btn-error btn-sm">
+                                Excluir
+                            </a>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                    {% else %}
+                    <tr>
+                        <td colspan="4" class="text-center">
+                            Nenhuma tarefa cadastrada.
+                        </td>
+                    </tr>
+
+                {% endif %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+{% endblock %}

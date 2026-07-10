@@ -1,0 +1,114 @@
+{% extends "base.html" %}
+
+{% block conteudo %}
+
+<div class="hero min-h-[50vh] rounded-2xl bg-purple-400 text-white shadow-xl">
+
+    <div class="hero-content flex-col lg:flex-row-reverse">
+
+        <div>
+
+            <h1 class="text-5xl xfont-semibold color text-white">
+
+                Bem-vindo ao StudyFlow 
+            </h1>
+
+            <p class="py-4 text-lg">
+
+                Organize suas matérias, tarefas e acompanhe seu desempenho em um só lugar.
+
+            </p>
+
+            <div class="flex gap-4">
+
+                <a href="/dashboard" class="btn btn-primary">
+
+                    Acessar Dashboard
+
+                </a>
+
+                <a href="/materias" class="btn btn-primary">
+
+                    Ver Matérias
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-10">
+
+    <div class="card bg-base-100 shadow-xl">
+
+        <div class="card-body">
+
+            <div class="text-5xl">📚</div>
+
+            <h2 class="card-title">
+
+                Organize suas matérias
+
+            </h2>
+
+            <p>
+
+                Cadastre todas as disciplinas e seus professores.
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="card bg-base-100 shadow-xl">
+
+        <div class="card-body">
+
+            <div class="text-5xl">📝</div>
+
+            <h2 class="card-title">
+
+                Controle suas tarefas
+
+            </h2>
+
+            <p>
+
+                Nunca mais esqueça uma atividade ou trabalho.
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="card bg-base-100 shadow-xl">
+
+        <div class="card-body">
+
+            <div class="text-5xl">📈</div>
+
+            <h2 class="card-title">
+
+                Acompanhe seu progresso
+
+            </h2>
+
+            <p>
+
+                Veja rapidamente quantas tarefas já concluiu.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

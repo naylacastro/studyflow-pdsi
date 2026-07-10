@@ -1,0 +1,94 @@
+/* Fundo */
+body{
+    background:#dea1d1;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Sidebar */
+.drawer-side{
+    background:#7caed1;
+}
+
+.drawer-side .menu a{
+    border-radius:12px;
+    margin:5px 12px;
+    transition:.3s;
+    font-weight:500;
+}
+
+.drawer-side .menu a:hover{
+    background:#8cadce;
+    color:#42315f;
+}
+
+/* Página */
+main{
+    background:#f5f7fb;
+    min-height:100vh;
+}
+
+/* Navbar */
+.navbar{
+    background:#dec1ce;
+    border-bottom:1px solid #dec1ce;
+}
+
+/* Cards */
+.card{
+    border-radius:20px;
+    border:none;
+    box-shadow:0 8px 30px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-4px);
+}
+
+/* Botões */
+.btn-primary{
+    background:#4d4da5 !important;
+    border:none;
+        border-radius:12px;
+
+}
+
+.btn-primary:hover{
+    background:#51dd3fca !important;
+}
+
+.btn-success{
+    background:#4d67a1 !important;
+    border:none;
+}
+
+.btn-error{
+    background:#ef4444 !important;
+}
+
+/* Inputs */
+.input{
+    border-radius:14px !important;
+}
+
+/* Tabelas */
+.table{
+    background:white;
+    border-radius:20px;
+}
+
+.table th{
+    background:#ede9fe;
+    color:#522c90;
+}
+
+/* Títulos */
+h1,h2,h3{
+    color:#1f2937;
+    font-weight:700;
+}
+
+/* Avatar */
+.avatar img{
+    border:3px solid #543982;
+}
